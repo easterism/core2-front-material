@@ -2510,6 +2510,7 @@ div[id^=fileupload-main_] tbody.files > tr:first-child > td {
     float: none;
 }
 .coreui-table-wrapper .filter-controls .filter-control.filter-control-type-text input,
+.coreui-table-wrapper .filter-controls .filter-control.filter-control-type-match input,
 .coreui-table-wrapper .filter-controls .filter-control.filter-control-type-select select {
     width: 200px;
 }
